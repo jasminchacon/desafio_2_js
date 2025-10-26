@@ -1,0 +1,41 @@
+#image img {
+  width: 600px;
+  height: auto;
+  margin: 50px auto;
+  display: flex;
+  justify-content: center;
+  border-radius: 6px;
+}
+section {
+  display: flex;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.contenedorSticker img {
+  width: 350px;
+  height: auto;
+  border-radius: 6px;
+}
+.contenedorSticker input {
+  margin: 5px auto;
+  width: 50px;
+  display: flex;
+  justify-content: center;
+}
+p {
+  text-align: center;
+  font-size: 20px;
+}
+#btnVerificar {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 6px;
+}
+
+#resultadoCantidad {
+  text-align: center;
+  font-size: 1rem;
+}
